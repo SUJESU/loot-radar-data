@@ -1,0 +1,37 @@
+name: Update PS5 India Deals
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'   # 6 மணி நேரத்துக்கு ஒருமுறை தானாக ரன் ஆகும்
+  workflow_dispatch:        # நீங்களே எப்ப வேணாலும் கிளிக் பண்ணி ரன் பண்ணலாம்
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-ps5:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright & Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Fetch PS5 India Deals
+        run: python fetch_ps5_deals.py
+
+      - name: Commit and Push ps5_deals.json
+        run: |
+          git config user.name "LootRadar Bot"
+          git config user.email "bot@lootradar.local"
+          git add ps5_deals.json
+          git diff --staged --quiet || git commit -m "Auto-update PS5 India deals"
+          git push
