@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:14:46.055365+00:00",
+  "updated_at": "2026-11-30T07:29:27.222000+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -45,20 +45,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1116/d03298758448a61da3580f2cd03c0878e7de7e22c4809449.png"
     },
     {
-      "title": "It Takes Two PS4™ & PS5™",
-      "currentPriceInr": 499.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
-    },
-    {
       "title": "Forza Horizon 5 Standard Edition",
       "currentPriceInr": 1599.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 60.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA22327_00-0629872585919347",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2417/4d27754720206805d54f5beddfcc0817700af978a56ff0db.jpg"
+    },
+    {
+      "title": "It Takes Two PS4™ & PS5™",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
     },
     {
       "title": "Forza Horizon 5 Premium Edition",
@@ -77,20 +77,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/97e9f5fa6e50c185d249956c6f198a2652a9217e69a59ecd.jpg"
     },
     {
-      "title": "TEKKEN 8",
-      "currentPriceInr": 1499.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 40.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA10594_00-TEKKEN8000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0312/1a7c7392295e02a8fa688fdadde8e75799526881f990ad2a.jpg"
-    },
-    {
       "title": "Split Fiction",
       "currentPriceInr": 2399.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA08560_00-SPLITSTANDARDED0",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2109/e91a606a8a96309d2349f48aac49c75bb8769b6610321f6b.png"
+    },
+    {
+      "title": "TEKKEN 8",
+      "currentPriceInr": 1499.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA10594_00-TEKKEN8000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0312/1a7c7392295e02a8fa688fdadde8e75799526881f990ad2a.jpg"
     },
     {
       "title": "Marvel’s Wolverine",
@@ -149,6 +149,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
     },
     {
+      "title": "Gran Turismo™ 7",
+      "currentPriceInr": 2499.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
+    },
+    {
       "title": "The Witcher 3: Wild Hunt — Remastered",
       "currentPriceInr": 1199.0,
       "regularPriceInr": 2999.0,
@@ -163,14 +171,6 @@
       "savingsPercent": 67.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1004-PPSA05805_00-GTATRILOGYBUNDLE",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1908/66WgIpQaNGoL2sXlsjiVB370.jpg"
-    },
-    {
-      "title": "Gran Turismo™ 7",
-      "currentPriceInr": 2499.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
     },
     {
       "title": "NBA 2K27",
@@ -189,12 +189,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png"
     },
     {
-      "title": "Mortal Kombat™ 1",
-      "currentPriceInr": 449.0,
-      "regularPriceInr": 2999.0,
-      "savingsPercent": 85.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MKONE00000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg"
+      "title": "Batman: Arkham Collection",
+      "currentPriceInr": 349.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-CUSA00135_00-ARKHAMCOLLECTION",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/0F23tOnLGzrtp74JvhJdhtpy.png"
     }
   ]
 }
