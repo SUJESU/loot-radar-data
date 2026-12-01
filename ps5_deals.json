@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:36:48.284827+00:00",
+  "updated_at": "2026-12-01T19:47:27.586146+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -37,6 +37,22 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0302/bZ1JTRXzoyl3hkcsloKcCgdB.jpg"
     },
     {
+      "title": "Red Dead Redemption 2:  Ultimate Edition",
+      "currentPriceInr": 1539.0,
+      "regularPriceInr": 7699.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-RDR2ULTMEDTNBUND",
+      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/3zDubiWo2X5WU18FGiwlsf4lKWb8MwkE.png"
+    },
+    {
+      "title": "Ghost of Tsushima DIRECTOR’S CUT",
+      "currentPriceInr": 2499.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA03208_00-GHOSTDIRECTORPS5",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/FEhFbXbOMnlh1y8Mi9dPuJHQ.png"
+    },
+    {
       "title": "Assassin's Creed Black Flag Resynced Deluxe Edition",
       "currentPriceInr": 3674.0,
       "regularPriceInr": 4899.0,
@@ -61,44 +77,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
     },
     {
+      "title": "Call of Duty®: Modern Warfare®",
+      "currentPriceInr": 1249.0,
+      "regularPriceInr": 4997.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA15277_00-CODMWSTANDARD001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1003/aEXbirwnPkBmgJtqr5FizxCg.png"
+    },
+    {
       "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 5599.0,
       "savingsPercent": 45.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA08338_00-MSM2DDE000000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/0357d5697ac91c4a9a6493eb0d02654006e417b4e0dbb351.png"
-    },
-    {
-      "title": "Red Dead Redemption 2:  Ultimate Edition",
-      "currentPriceInr": 1539.0,
-      "regularPriceInr": 7699.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-RDR2ULTMEDTNBUND",
-      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/3zDubiWo2X5WU18FGiwlsf4lKWb8MwkE.png"
-    },
-    {
-      "title": "Ghost of Tsushima DIRECTOR’S CUT",
-      "currentPriceInr": 2499.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA03208_00-GHOSTDIRECTORPS5",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/FEhFbXbOMnlh1y8Mi9dPuJHQ.png"
-    },
-    {
-      "title": "Gran Turismo™ 7 – Power Pack",
-      "currentPriceInr": 1997.0,
-      "regularPriceInr": 2497.0,
-      "savingsPercent": 20.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7IGC5MWPP10009",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1808/778ee0678e4e30568405ca93b7deca103b8a646081999b49.png"
-    },
-    {
-      "title": "Mortal Kombat™ 1: Definitive Edition",
-      "currentPriceInr": 1199.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MK1DEFINED000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
     },
     {
       "title": "NBA 2K27 Vice City Edition",
@@ -109,20 +101,44 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/805157df01982ca47f0b33a6c823c9328edc3a32b5ee6fa4.png"
     },
     {
-      "title": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
-      "currentPriceInr": 1679.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 70.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA02050_00-CODCWTHEGAME0001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png"
+      "title": "Hogwarts Legacy: Digital Deluxe Edition",
+      "currentPriceInr": 529.0,
+      "regularPriceInr": 5299.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01603_00-HOGWARTSLGCYDELX",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/4ddb6640a270d7a6e022a044102253fa9bbe48233e1ad577.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare®",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 4997.0,
+      "title": "Mortal Kombat 11 Ultimate PS4 & PS5",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 4995.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
+    },
+    {
+      "title": "Mortal Kombat™ 1: Definitive Edition",
+      "currentPriceInr": 1199.0,
+      "regularPriceInr": 4799.0,
       "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA15277_00-CODMWSTANDARD001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1003/aEXbirwnPkBmgJtqr5FizxCg.png"
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MK1DEFINED000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
+    },
+    {
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl — Standard to Ultimate Upgrade",
+      "currentPriceInr": 2746.0,
+      "regularPriceInr": 4578.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-0690310410439955",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0615/62d8147fe66aeec1fa4cdfbc65d3e615e9ae1acbaaae3eba.jpg"
+    },
+    {
+      "title": "Grand Theft Auto Online (PlayStation®5)",
+      "currentPriceInr": 834.0,
+      "regularPriceInr": 1669.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-PPSA01721_00-GTAOSTANDALONE01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0302/tsPK3f1LykIBkCUxAEdPMfeZ.png"
     },
     {
       "title": "WWE 2K26 Monday Night War Edition",
@@ -133,12 +149,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3021/93699c1a629dfa85523b5fc5198fe42e81a9d53ecada1da0.png"
     },
     {
-      "title": "Forza Horizon 5 Premium Add-Ons Bundle",
-      "currentPriceInr": 1664.0,
-      "regularPriceInr": 4162.0,
+      "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+      "currentPriceInr": 678.0,
+      "regularPriceInr": 1695.0,
       "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA22327_00-0395595453299648",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0520/a92e9e609818db42fdc1b6ab5e607d8237d709f851adde8f.png"
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA07904_00-CODMW2RSTANDARD1",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
     },
     {
       "title": "Street Fighter™ 6",
@@ -149,44 +165,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1304/d3fe13158b1b3a35537347c249dd91ce1658f4f916e13ebf.png"
     },
     {
-      "title": "Street Fighter™ 6 - Year 3 Ultimate Pass",
-      "currentPriceInr": 2397.0,
-      "regularPriceInr": 2997.0,
-      "savingsPercent": 20.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA02633_00-SF6000000000Y3UP",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/0602/dd419150b694421c16df06d14196c935b21d9ecfb147c354.png"
-    },
-    {
-      "title": "Mortal Kombat™ 1: Khaos Reigns Expansion",
-      "currentPriceInr": 832.0,
-      "regularPriceInr": 4162.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MKONEKR000EXPANS",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1920/282a21cac3df0d6c27130baa26fdf094a25463be6be8a51a.png"
-    },
-    {
-      "title": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
-      "currentPriceInr": 2239.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
-    },
-    {
-      "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-      "currentPriceInr": 678.0,
-      "regularPriceInr": 1695.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA07904_00-CODMW2RSTANDARD1",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
-    },
-    {
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl — Standard to Ultimate Upgrade",
-      "currentPriceInr": 2746.0,
-      "regularPriceInr": 4578.0,
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "currentPriceInr": 2099.0,
+      "regularPriceInr": 3499.0,
       "savingsPercent": 40.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-0690310410439955",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0615/62d8147fe66aeec1fa4cdfbc65d3e615e9ae1acbaaae3eba.jpg"
+      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
+    },
+    {
+      "title": "The Outer Worlds 2 Premium Edition",
+      "currentPriceInr": 2999.0,
+      "regularPriceInr": 7499.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA24588_00-0630323182567917",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2016/86023e101a6cc576d13029ab3a29a037eb2507024fffc8c9.png"
+    },
+    {
+      "title": "TEKKEN 8 - Season 2 Deluxe Edition",
+      "currentPriceInr": 3599.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA10594_00-TK8S2DLXEDITION0",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2113/7db881e44f47ad1b48e5767f79d61a4a9744bf2ed9afb486.jpg"
     }
   ]
 }
