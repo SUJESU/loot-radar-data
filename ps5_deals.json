@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:47:27.586146+00:00",
+  "updated_at": "2026-12-02T01:50:57.361213+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -93,12 +93,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/0357d5697ac91c4a9a6493eb0d02654006e417b4e0dbb351.png"
     },
     {
+      "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+      "currentPriceInr": 678.0,
+      "regularPriceInr": 1695.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA07904_00-CODMW2RSTANDARD1",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
+    },
+    {
       "title": "NBA 2K27 Vice City Edition",
       "currentPriceInr": 5999.0,
       "regularPriceInr": 5999.0,
       "savingsPercent": 0.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA35889_00-NBA2K27HOLIDAYED",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/805157df01982ca47f0b33a6c823c9328edc3a32b5ee6fa4.png"
+    },
+    {
+      "title": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
+      "currentPriceInr": 1679.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 70.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA02050_00-CODCWTHEGAME0001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png"
     },
     {
       "title": "Hogwarts Legacy: Digital Deluxe Edition",
@@ -115,6 +131,14 @@
       "savingsPercent": 90.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
+      "currentPriceInr": 2239.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
     },
     {
       "title": "Mortal Kombat™ 1: Definitive Edition",
@@ -149,14 +173,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3021/93699c1a629dfa85523b5fc5198fe42e81a9d53ecada1da0.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-      "currentPriceInr": 678.0,
-      "regularPriceInr": 1695.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA07904_00-CODMW2RSTANDARD1",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
-    },
-    {
       "title": "Street Fighter™ 6",
       "currentPriceInr": 1249.0,
       "regularPriceInr": 2499.0,
@@ -171,22 +187,6 @@
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
-    },
-    {
-      "title": "The Outer Worlds 2 Premium Edition",
-      "currentPriceInr": 2999.0,
-      "regularPriceInr": 7499.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA24588_00-0630323182567917",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2016/86023e101a6cc576d13029ab3a29a037eb2507024fffc8c9.png"
-    },
-    {
-      "title": "TEKKEN 8 - Season 2 Deluxe Edition",
-      "currentPriceInr": 3599.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA10594_00-TK8S2DLXEDITION0",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2113/7db881e44f47ad1b48e5767f79d61a4a9744bf2ed9afb486.jpg"
     }
   ]
 }
