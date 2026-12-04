@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:47:12.804492+00:00",
+  "updated_at": "2026-12-04T07:40:23.777606+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -21,14 +21,6 @@
       "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/3zDubiWo2X5WU18FGiwlsf4lKWb8MwkE.png"
     },
     {
-      "title": "Gran Turismo™ 7",
-      "currentPriceInr": 2499.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
-    },
-    {
       "title": "WWE 2K26 Standard Edition",
       "currentPriceInr": 1649.0,
       "regularPriceInr": 4999.0,
@@ -43,6 +35,14 @@
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1004-PPSA01721_00-GTAVCROSSGENBUND",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0302/bZ1JTRXzoyl3hkcsloKcCgdB.jpg"
+    },
+    {
+      "title": "Gran Turismo™ 7",
+      "currentPriceInr": 2499.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
     },
     {
       "title": "Ghost of Tsushima DIRECTOR’S CUT",
@@ -85,14 +85,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
     },
     {
-      "title": "Assassin's Creed Black Flag Resynced Deluxe Edition",
-      "currentPriceInr": 3674.0,
-      "regularPriceInr": 4899.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0001-PPSA28183_00-DELUXE0000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/d188fb5a620906c645e206dbd097902e763d0ad1683ea3a6.jpg"
-    },
-    {
       "title": "Hogwarts Legacy: Digital Deluxe Edition",
       "currentPriceInr": 529.0,
       "regularPriceInr": 5299.0,
@@ -107,6 +99,14 @@
       "savingsPercent": 60.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA22327_00-0547256477986893",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/0c5df2b67b23263d055f3b78aeb77a6ce4668bb078fced77.jpg"
+    },
+    {
+      "title": "Assassin's Creed Black Flag Resynced Deluxe Edition",
+      "currentPriceInr": 3674.0,
+      "regularPriceInr": 4899.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0001-PPSA28183_00-DELUXE0000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/d188fb5a620906c645e206dbd097902e763d0ad1683ea3a6.jpg"
     },
     {
       "title": "Grand Theft Auto Online (PlayStation®5)",
@@ -125,22 +125,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202103/1217/1MK4BAC12fTO0k5PpFxRZob4.png"
     },
     {
-      "title": "WWE 2K26 Monday Night War Edition",
-      "currentPriceInr": 4399.0,
-      "regularPriceInr": 10999.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA34299_00-WWE2K26MONNWEDIT",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3021/93699c1a629dfa85523b5fc5198fe42e81a9d53ecada1da0.png"
-    },
-    {
-      "title": "Mortal Kombat 11 Ultimate PS4 & PS5",
-      "currentPriceInr": 499.0,
-      "regularPriceInr": 4995.0,
-      "savingsPercent": 90.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
-    },
-    {
       "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
       "currentPriceInr": 678.0,
       "regularPriceInr": 1695.0,
@@ -157,14 +141,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
-      "currentPriceInr": 2239.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
-    },
-    {
       "title": "Mortal Kombat™ 1: Definitive Edition",
       "currentPriceInr": 1199.0,
       "regularPriceInr": 4799.0,
@@ -173,20 +149,44 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
     },
     {
+      "title": "Mortal Kombat 11 Ultimate PS4 & PS5",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 4995.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
+      "currentPriceInr": 2239.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
+    },
+    {
+      "title": "WWE 2K26 Monday Night War Edition",
+      "currentPriceInr": 4399.0,
+      "regularPriceInr": 10999.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA34299_00-WWE2K26MONNWEDIT",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3021/93699c1a629dfa85523b5fc5198fe42e81a9d53ecada1da0.png"
+    },
+    {
+      "title": "Call of Duty®: WWII - Gold Edition",
+      "currentPriceInr": 999.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA08630_00-CODWWIIGOLDED001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
+    },
+    {
       "title": "The Last of Us™ Complete",
       "currentPriceInr": 4535.0,
       "regularPriceInr": 7199.0,
       "savingsPercent": 37.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
-    },
-    {
-      "title": "Mafia: Trilogy",
-      "currentPriceInr": 799.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1001-CUSA03617_00-MAFIATRILOGYDEFI",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0902/GaYrunFJCzGUPia3zqBW6b25.jpg"
     }
   ]
 }
