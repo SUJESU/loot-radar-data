@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:40:23.777606+00:00",
+  "updated_at": "2026-12-04T20:35:21.153104+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -173,20 +173,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3021/93699c1a629dfa85523b5fc5198fe42e81a9d53ecada1da0.png"
     },
     {
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "currentPriceInr": 2099.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
+    },
+    {
       "title": "Call of Duty®: WWII - Gold Edition",
       "currentPriceInr": 999.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA08630_00-CODWWIIGOLDED001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
-    },
-    {
-      "title": "The Last of Us™ Complete",
-      "currentPriceInr": 4535.0,
-      "regularPriceInr": 7199.0,
-      "savingsPercent": 37.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
     }
   ]
 }
