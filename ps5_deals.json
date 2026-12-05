@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:01:50.620302+00:00",
+  "updated_at": "2026-12-05T20:11:59.217638+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -173,20 +173,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
     },
     {
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "currentPriceInr": 2099.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
+    },
+    {
       "title": "Mafia: Trilogy",
       "currentPriceInr": 799.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 80.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1001-CUSA03617_00-MAFIATRILOGYDEFI",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0902/GaYrunFJCzGUPia3zqBW6b25.jpg"
-    },
-    {
-      "title": "The Last of Us™ Complete",
-      "currentPriceInr": 4535.0,
-      "regularPriceInr": 7199.0,
-      "savingsPercent": 37.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
     }
   ]
 }
