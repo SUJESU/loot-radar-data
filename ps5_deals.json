@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:12:14.326080+00:00",
+  "updated_at": "2026-12-07T07:24:21.244251+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -45,20 +45,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/FEhFbXbOMnlh1y8Mi9dPuJHQ.png"
     },
     {
-      "title": "Gran Turismo™ 7",
-      "currentPriceInr": 2499.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
-    },
-    {
       "title": "Call of Duty®: Modern Warfare®",
       "currentPriceInr": 1249.0,
       "regularPriceInr": 4997.0,
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA15277_00-CODMWSTANDARD001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1003/aEXbirwnPkBmgJtqr5FizxCg.png"
+    },
+    {
+      "title": "Gran Turismo™ 7",
+      "currentPriceInr": 2499.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
     },
     {
       "title": "Forza Horizon 5 Deluxe Edition",
@@ -85,20 +85,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
     },
     {
-      "title": "Hogwarts Legacy: Digital Deluxe Edition",
-      "currentPriceInr": 529.0,
-      "regularPriceInr": 5299.0,
-      "savingsPercent": 90.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01603_00-HOGWARTSLGCYDELX",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/4ddb6640a270d7a6e022a044102253fa9bbe48233e1ad577.png"
-    },
-    {
       "title": "ASTRO BOT Digital Deluxe Edition",
       "currentPriceInr": 3599.0,
       "regularPriceInr": 4799.0,
       "savingsPercent": 25.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA21567_00-DDE0000000000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
+    },
+    {
+      "title": "Hogwarts Legacy: Digital Deluxe Edition",
+      "currentPriceInr": 529.0,
+      "regularPriceInr": 5299.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01603_00-HOGWARTSLGCYDELX",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/4ddb6640a270d7a6e022a044102253fa9bbe48233e1ad577.png"
     },
     {
       "title": "Tomb Raider: Definitive Survivor Trilogy",
@@ -141,14 +141,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
     },
     {
-      "title": "Mortal Kombat™ 1: Definitive Edition",
-      "currentPriceInr": 1199.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MK1DEFINED000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
-    },
-    {
       "title": "Call of Duty®: WWII - Gold Edition",
       "currentPriceInr": 999.0,
       "regularPriceInr": 3999.0,
@@ -157,20 +149,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
     },
     {
-      "title": "Mortal Kombat 11 Ultimate PS4 & PS5",
-      "currentPriceInr": 499.0,
-      "regularPriceInr": 4995.0,
-      "savingsPercent": 90.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
+      "title": "Mortal Kombat™ 1: Definitive Edition",
+      "currentPriceInr": 1199.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MK1DEFINED000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
     },
     {
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "currentPriceInr": 2099.0,
-      "regularPriceInr": 3499.0,
-      "savingsPercent": 40.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
+      "title": "Mafia: Trilogy",
+      "currentPriceInr": 799.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1001-CUSA03617_00-MAFIATRILOGYDEFI",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0902/GaYrunFJCzGUPia3zqBW6b25.jpg"
     },
     {
       "title": "WWE 2K26 Monday Night War Edition",
@@ -181,12 +173,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3021/93699c1a629dfa85523b5fc5198fe42e81a9d53ecada1da0.png"
     },
     {
-      "title": "Mafia: Trilogy",
-      "currentPriceInr": 799.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1001-CUSA03617_00-MAFIATRILOGYDEFI",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0902/GaYrunFJCzGUPia3zqBW6b25.jpg"
+      "title": "Mortal Kombat 11 Ultimate PS4 & PS5",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 4995.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
+    },
+    {
+      "title": "Assassin's Creed Black Flag Resynced Deluxe Edition",
+      "currentPriceInr": 3674.0,
+      "regularPriceInr": 4899.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0001-PPSA28183_00-DELUXE0000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/d188fb5a620906c645e206dbd097902e763d0ad1683ea3a6.jpg"
     }
   ]
 }
