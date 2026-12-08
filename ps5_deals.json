@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:24:21.244251+00:00",
+  "updated_at": "2026-12-08T01:41:47.627621+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -125,14 +125,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
     },
     {
-      "title": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
-      "currentPriceInr": 1679.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 70.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA02050_00-CODCWTHEGAME0001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png"
-    },
-    {
       "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
       "currentPriceInr": 678.0,
       "regularPriceInr": 1695.0,
@@ -149,12 +141,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
     },
     {
+      "title": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
+      "currentPriceInr": 1679.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 70.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA02050_00-CODCWTHEGAME0001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png"
+    },
+    {
       "title": "Mortal Kombat™ 1: Definitive Edition",
       "currentPriceInr": 1199.0,
       "regularPriceInr": 4799.0,
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA07571_00-MK1DEFINED000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® II - Cross-Gen Bundle",
+      "currentPriceInr": 1679.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 70.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW2CROSSGEN01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/2800/1inUo7VTdbmAD9c1efdZGB9R.png"
     },
     {
       "title": "Mafia: Trilogy",
@@ -179,14 +187,6 @@
       "savingsPercent": 90.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01619_00-MK11ULTIMATEKOLL",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2021/HegzrjPhpJBKyqzuk6Hvk3hI.jpg"
-    },
-    {
-      "title": "Assassin's Creed Black Flag Resynced Deluxe Edition",
-      "currentPriceInr": 3674.0,
-      "regularPriceInr": 4899.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0001-PPSA28183_00-DELUXE0000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/d188fb5a620906c645e206dbd097902e763d0ad1683ea3a6.jpg"
     }
   ]
 }
