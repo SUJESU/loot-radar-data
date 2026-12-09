@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:36:22.059396+00:00",
+  "updated_at": "2026-12-09T20:23:18.248175+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -69,20 +69,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1003/aEXbirwnPkBmgJtqr5FizxCg.png"
     },
     {
-      "title": "ASTRO BOT Digital Deluxe Edition",
-      "currentPriceInr": 3599.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA21567_00-DDE0000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
-    },
-    {
       "title": "Cricket 26 - Pro Team Edition",
       "currentPriceInr": 3179.0,
       "regularPriceInr": 5299.0,
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP6665-PPSA28053_00-C2600DELUXE00001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
+    },
+    {
+      "title": "ASTRO BOT Digital Deluxe Edition",
+      "currentPriceInr": 3599.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA21567_00-DDE0000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
     },
     {
       "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
@@ -157,14 +157,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
     },
     {
-      "title": "The Last of Us™ Complete",
-      "currentPriceInr": 4535.0,
-      "regularPriceInr": 7199.0,
-      "savingsPercent": 37.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
-    },
-    {
       "title": "Call of Duty®: Modern Warfare® II - Cross-Gen Bundle",
       "currentPriceInr": 1679.0,
       "regularPriceInr": 5599.0,
@@ -187,6 +179,14 @@
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
+    },
+    {
+      "title": "Need for Speed™ Heat",
+      "currentPriceInr": 399.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-CUSA15090_00-NEEDFORSPEED2020",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/KWPE2EWFVWqpyWpO33wgi20f.png"
     }
   ]
 }
