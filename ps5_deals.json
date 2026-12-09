@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:58:01.851785+00:00",
+  "updated_at": "2026-12-09T03:36:22.059396+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -53,20 +53,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/0c5df2b67b23263d055f3b78aeb77a6ce4668bb078fced77.jpg"
     },
     {
-      "title": "Call of Duty®: Modern Warfare®",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 4997.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA15277_00-CODMWSTANDARD001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1003/aEXbirwnPkBmgJtqr5FizxCg.png"
-    },
-    {
       "title": "Gran Turismo™ 7",
       "currentPriceInr": 2499.0,
       "regularPriceInr": 4999.0,
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9001-PPSA01316_00-GT7STD0000000PS5",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare®",
+      "currentPriceInr": 1249.0,
+      "regularPriceInr": 4997.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA15277_00-CODMWSTANDARD001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1003/aEXbirwnPkBmgJtqr5FizxCg.png"
     },
     {
       "title": "ASTRO BOT Digital Deluxe Edition",
@@ -117,14 +117,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0302/tsPK3f1LykIBkCUxAEdPMfeZ.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
-      "currentPriceInr": 2239.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
-    },
-    {
       "title": "Mortal Kombat™ 1: Definitive Edition",
       "currentPriceInr": 1199.0,
       "regularPriceInr": 4799.0,
@@ -133,12 +125,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0121/43a2fce7da71191778b68954298a60a6bafd708e8d43d1f0.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-      "currentPriceInr": 678.0,
-      "regularPriceInr": 1695.0,
+      "title": "Call of Duty®: WWII - Gold Edition",
+      "currentPriceInr": 999.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA08630_00-CODWWIIGOLDED001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
+      "currentPriceInr": 2239.0,
+      "regularPriceInr": 5599.0,
       "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA07904_00-CODMW2RSTANDARD1",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
     },
     {
       "title": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
@@ -149,12 +149,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png"
     },
     {
-      "title": "Call of Duty®: WWII - Gold Edition",
-      "currentPriceInr": 999.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA08630_00-CODWWIIGOLDED001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
+      "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+      "currentPriceInr": 678.0,
+      "regularPriceInr": 1695.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA07904_00-CODMW2RSTANDARD1",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/9cpUjddAWgBvJTY4MvmqyyE1.png"
+    },
+    {
+      "title": "The Last of Us™ Complete",
+      "currentPriceInr": 4535.0,
+      "regularPriceInr": 7199.0,
+      "savingsPercent": 37.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
     },
     {
       "title": "Call of Duty®: Modern Warfare® II - Cross-Gen Bundle",
@@ -171,14 +179,6 @@
       "savingsPercent": 80.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1001-CUSA03617_00-MAFIATRILOGYDEFI",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0902/GaYrunFJCzGUPia3zqBW6b25.jpg"
-    },
-    {
-      "title": "The Last of Us™ Complete",
-      "currentPriceInr": 4535.0,
-      "regularPriceInr": 7199.0,
-      "savingsPercent": 37.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
     },
     {
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
