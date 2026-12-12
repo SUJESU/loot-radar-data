@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:36:55.926466+00:00",
+  "updated_at": "2026-12-12T21:53:31.006548+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -165,6 +165,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2ayZQhljrVwBCDctw74y0ncL.jpg"
     },
     {
+      "title": "007 First Light - Deluxe Edition",
+      "currentPriceInr": 2399.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP3969-PPSA11386_00-007FLDELUXE00000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0110/942c8ebbe09f479fd141031ba571f4ae17b2045146df2ede.jpg"
+    },
+    {
       "title": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
       "currentPriceInr": 1679.0,
       "regularPriceInr": 5599.0,
@@ -187,14 +195,6 @@
       "savingsPercent": 60.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW3CROSSGEN01",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1415/8d9af953f938ba6cb9f9e73cd94424df2d33b0f313794739.png"
-    },
-    {
-      "title": "Mafia: Trilogy",
-      "currentPriceInr": 799.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1001-CUSA03617_00-MAFIATRILOGYDEFI",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0902/GaYrunFJCzGUPia3zqBW6b25.jpg"
     }
   ]
 }
