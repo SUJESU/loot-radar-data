@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:54:14.130958+00:00",
+  "updated_at": "2026-12-17T05:22:50.671661+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -45,14 +45,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
     },
     {
-      "title": "Ghost of Tsushima DIRECTOR’S CUT",
-      "currentPriceInr": 2499.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA03208_00-GHOSTDIRECTORPS5",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/FEhFbXbOMnlh1y8Mi9dPuJHQ.png"
-    },
-    {
       "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 5599.0,
@@ -61,12 +53,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/0357d5697ac91c4a9a6493eb0d02654006e417b4e0dbb351.png"
     },
     {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
+      "title": "Ghost of Tsushima DIRECTOR’S CUT",
+      "currentPriceInr": 2499.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA03208_00-GHOSTDIRECTORPS5",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/FEhFbXbOMnlh1y8Mi9dPuJHQ.png"
     },
     {
       "title": "Tomb Raider: Definitive Survivor Trilogy",
@@ -75,6 +67,14 @@
       "savingsPercent": 90.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0082-CUSA27688_00-0299001029018095",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202103/1217/1MK4BAC12fTO0k5PpFxRZob4.png"
+    },
+    {
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     },
     {
       "title": "Resident Evil 4",
@@ -93,12 +93,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
     },
     {
-      "title": "The Last of Us™ Complete",
-      "currentPriceInr": 4535.0,
-      "regularPriceInr": 7199.0,
-      "savingsPercent": 37.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
+      "title": "Resident Evil Remake Trilogy",
+      "currentPriceInr": 1847.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 58.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA07412_00-BHB0000000000003",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2609/3b13548dff7274adaf3ff2504307e1cee0fc08be1cb5a73a.png"
     },
     {
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -109,12 +109,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
     },
     {
-      "title": "Resident Evil Remake Trilogy",
-      "currentPriceInr": 1847.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 58.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA07412_00-BHB0000000000003",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2609/3b13548dff7274adaf3ff2504307e1cee0fc08be1cb5a73a.png"
+      "title": "The Last of Us™ Complete",
+      "currentPriceInr": 4535.0,
+      "regularPriceInr": 7199.0,
+      "savingsPercent": 37.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA29488_00-0000000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0118/5e3fe44217c4ecb144f636b33debf58e0db223ff58ff0cbe.jpg"
     },
     {
       "title": "Need for Speed™ Heat",
@@ -141,12 +141,36 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1304/d3fe13158b1b3a35537347c249dd91ce1658f4f916e13ebf.png"
     },
     {
+      "title": "RESIDENT EVIL 2",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA04289_00-BH2R000000000001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/LHCbcu3PEOdWPN3htTlo9M43.png"
+    },
+    {
+      "title": "Onimusha: WotS - Deluxe Edition",
+      "currentPriceInr": 3359.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA27836_00-0000000000000002",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1506/7ce22c060c328ef58b94e4aaaa3f6504e0675298c9a8f8c9.png"
+    },
+    {
       "title": "The Last of Us Part II",
       "currentPriceInr": 1249.0,
       "regularPriceInr": 2499.0,
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA10249_00-THELASTOFUSPART2",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/UIRjzDjQKrOD4kx6ubmlOsrA.png"
+    },
+    {
+      "title": "Devil May Cry 5 Special Edition",
+      "currentPriceInr": 624.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA01443_00-DMC5SE0000000001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/cg4NptGK2ie69Z7HDYA9any2.jpg"
     },
     {
       "title": "BioShock Infinite: Legacy Edition",
@@ -163,30 +187,6 @@
       "savingsPercent": 80.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP3969-CUSA12659_00-HITMANHDENHANCED",
       "thumbUrl": "https://image.api.playstation.com/cdn/EP3969/CUSA12659_00/XbnMLfJGPSiHmBjGaRV7L7WBsbGMOLl5.png"
-    },
-    {
-      "title": "RESIDENT EVIL 2",
-      "currentPriceInr": 499.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA04289_00-BH2R000000000001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/LHCbcu3PEOdWPN3htTlo9M43.png"
-    },
-    {
-      "title": "Devil May Cry 5 Special Edition",
-      "currentPriceInr": 624.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA01443_00-DMC5SE0000000001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/cg4NptGK2ie69Z7HDYA9any2.jpg"
-    },
-    {
-      "title": "Dragon's Dogma 2: Dark Arisen",
-      "currentPriceInr": 2559.0,
-      "regularPriceInr": 3199.0,
-      "savingsPercent": 20.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA09664_00-DD2DA00000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1204/bda29a4dc7a570619be6201ba50060a5ee61a5eef2e2498a.png"
     }
   ]
 }
