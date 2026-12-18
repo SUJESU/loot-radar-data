@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:55:53.758698+00:00",
+  "updated_at": "2026-12-18T04:49:11.471776+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -21,14 +21,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
     },
     {
-      "title": "UFC® 6 Ultimate Edition",
-      "currentPriceInr": 3749.0,
-      "regularPriceInr": 7499.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA23566_00-ULTIMATEEDITION0",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/5954d3530c2bf07655460216469475f889e77f6f83fe0c8e.png"
-    },
-    {
       "title": "Gran Turismo™ 7",
       "currentPriceInr": 2499.0,
       "regularPriceInr": 4999.0,
@@ -45,14 +37,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
     },
     {
-      "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
-      "currentPriceInr": 3079.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 45.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA08338_00-MSM2DDE000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/0357d5697ac91c4a9a6493eb0d02654006e417b4e0dbb351.png"
-    },
-    {
       "title": "Ghost of Tsushima DIRECTOR’S CUT",
       "currentPriceInr": 2499.0,
       "regularPriceInr": 4999.0,
@@ -61,12 +45,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/FEhFbXbOMnlh1y8Mi9dPuJHQ.png"
     },
     {
+      "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
+      "currentPriceInr": 3079.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 45.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA08338_00-MSM2DDE000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/0357d5697ac91c4a9a6493eb0d02654006e417b4e0dbb351.png"
+    },
+    {
       "title": "PRAGMATA",
       "currentPriceInr": 2507.0,
       "regularPriceInr": 3799.0,
       "savingsPercent": 34.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
+    },
+    {
+      "title": "It Takes Two PS4™ & PS5™",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
     },
     {
       "title": "Tomb Raider: Definitive Survivor Trilogy",
@@ -133,6 +133,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1101/6JXslFDceEZUjTfwEamrXFTJ.png"
     },
     {
+      "title": "Red Dead Redemption 2",
+      "currentPriceInr": 1149.0,
+      "regularPriceInr": 4599.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
+      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
+    },
+    {
       "title": "Street Fighter™ 6",
       "currentPriceInr": 1249.0,
       "regularPriceInr": 2499.0,
@@ -155,14 +163,6 @@
       "savingsPercent": 80.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA04289_00-BH2R000000000001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/LHCbcu3PEOdWPN3htTlo9M43.png"
-    },
-    {
-      "title": "Onimusha: WotS - Deluxe Edition",
-      "currentPriceInr": 3359.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 30.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA27836_00-0000000000000002",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1506/7ce22c060c328ef58b94e4aaaa3f6504e0675298c9a8f8c9.png"
     },
     {
       "title": "FINAL FANTASY VII REBIRTH",
