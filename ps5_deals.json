@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:49:11.471776+00:00",
+  "updated_at": "2026-12-18T12:21:11.870403+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -149,12 +149,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1304/d3fe13158b1b3a35537347c249dd91ce1658f4f916e13ebf.png"
     },
     {
-      "title": "The Last of Us Part II",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA10249_00-THELASTOFUSPART2",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/UIRjzDjQKrOD4kx6ubmlOsrA.png"
+      "title": "FINAL FANTASY VII REBIRTH",
+      "currentPriceInr": 524.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 85.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0082-PPSA08668_00-0783148264580163",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png"
     },
     {
       "title": "RESIDENT EVIL 2",
@@ -165,12 +165,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/LHCbcu3PEOdWPN3htTlo9M43.png"
     },
     {
-      "title": "FINAL FANTASY VII REBIRTH",
-      "currentPriceInr": 524.0,
-      "regularPriceInr": 3499.0,
-      "savingsPercent": 85.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0082-PPSA08668_00-0783148264580163",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png"
+      "title": "The Last of Us Part II",
+      "currentPriceInr": 1249.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA10249_00-THELASTOFUSPART2",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/UIRjzDjQKrOD4kx6ubmlOsrA.png"
+    },
+    {
+      "title": "Resident Evil Village PS4 & PS5",
+      "currentPriceInr": 624.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA01557_00-VILLAGEFULLGAMEX",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/QDaRpXJyMxLjNvrNbpTgXf41.png"
     },
     {
       "title": "Devil May Cry 5 Special Edition",
@@ -179,14 +187,6 @@
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA01443_00-DMC5SE0000000001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/cg4NptGK2ie69Z7HDYA9any2.jpg"
-    },
-    {
-      "title": "Dragon's Dogma 2: Dark Arisen",
-      "currentPriceInr": 2559.0,
-      "regularPriceInr": 3199.0,
-      "savingsPercent": 20.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA09664_00-DD2DA00000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1204/bda29a4dc7a570619be6201ba50060a5ee61a5eef2e2498a.png"
     }
   ]
 }
