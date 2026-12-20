@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:29:06.373712+00:00",
+  "updated_at": "2026-12-20T11:52:37.930462+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -37,6 +37,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
     },
     {
+      "title": "Red Dead Redemption 2",
+      "currentPriceInr": 1149.0,
+      "regularPriceInr": 4599.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
+      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
+    },
+    {
       "title": "Onimusha: Way of the Sword",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 4399.0,
@@ -61,12 +69,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/0357d5697ac91c4a9a6493eb0d02654006e417b4e0dbb351.png"
     },
     {
-      "title": "Red Dead Redemption 2",
-      "currentPriceInr": 1149.0,
-      "regularPriceInr": 4599.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
-      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     },
     {
       "title": "Tomb Raider: Definitive Survivor Trilogy",
@@ -75,14 +83,6 @@
       "savingsPercent": 90.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0082-CUSA27688_00-0299001029018095",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202103/1217/1MK4BAC12fTO0k5PpFxRZob4.png"
-    },
-    {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     },
     {
       "title": "Resident Evil 4",
@@ -109,14 +109,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
     },
     {
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "currentPriceInr": 2099.0,
-      "regularPriceInr": 3499.0,
-      "savingsPercent": 40.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
-    },
-    {
       "title": "The Last of Us™ Complete",
       "currentPriceInr": 4535.0,
       "regularPriceInr": 7199.0,
@@ -133,20 +125,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/KWPE2EWFVWqpyWpO33wgi20f.png"
     },
     {
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "currentPriceInr": 2099.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EB0236-PPSA28336_00-STALKER2UA000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0507/93c4f54159c8f0570d7c84cd038965c6dc19ce970f012810.png"
+    },
+    {
       "title": "Uncharted™: The Nathan Drake Collection",
       "currentPriceInr": 449.0,
       "regularPriceInr": 1499.0,
       "savingsPercent": 70.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA02343_00-UNCHARTEDTRILOGY",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1101/6JXslFDceEZUjTfwEamrXFTJ.png"
-    },
-    {
-      "title": "A Way Out",
-      "currentPriceInr": 269.0,
-      "regularPriceInr": 1499.0,
-      "savingsPercent": 82.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-CUSA08004_00-AWAYOUTEU0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png"
     },
     {
       "title": "FINAL FANTASY VII REBIRTH",
@@ -157,20 +149,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/4a13ce96b9aee645c5e513658e93d7a19da511e7ef3501d9.png"
     },
     {
+      "title": "A Way Out",
+      "currentPriceInr": 269.0,
+      "regularPriceInr": 1499.0,
+      "savingsPercent": 82.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-CUSA08004_00-AWAYOUTEU0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png"
+    },
+    {
+      "title": "NBA 2K27",
+      "currentPriceInr": 1999.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA35889_00-NBA2K27000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
+    },
+    {
       "title": "Street Fighter™ 6",
       "currentPriceInr": 1249.0,
       "regularPriceInr": 2499.0,
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA02633_00-SF600000STANDARD",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1304/d3fe13158b1b3a35537347c249dd91ce1658f4f916e13ebf.png"
-    },
-    {
-      "title": "The Last of Us Part II",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA10249_00-THELASTOFUSPART2",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/UIRjzDjQKrOD4kx6ubmlOsrA.png"
     },
     {
       "title": "RESIDENT EVIL 2",
@@ -181,12 +181,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/LHCbcu3PEOdWPN3htTlo9M43.png"
     },
     {
-      "title": "Resident Evil Village PS4 & PS5",
-      "currentPriceInr": 624.0,
+      "title": "The Last of Us Part II",
+      "currentPriceInr": 1249.0,
       "regularPriceInr": 2499.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA01557_00-VILLAGEFULLGAMEX",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/QDaRpXJyMxLjNvrNbpTgXf41.png"
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA10249_00-THELASTOFUSPART2",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/UIRjzDjQKrOD4kx6ubmlOsrA.png"
     }
   ]
 }
