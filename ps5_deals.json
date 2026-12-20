@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:04:12.554711+00:00",
+  "updated_at": "2026-12-20T04:29:06.373712+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 23,
@@ -29,20 +29,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png"
     },
     {
-      "title": "Onimusha: Way of the Sword",
-      "currentPriceInr": 3079.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 30.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA27836_00-0000000000000001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
-    },
-    {
       "title": "It Takes Two PS4™ & PS5™",
       "currentPriceInr": 499.0,
       "regularPriceInr": 2499.0,
       "savingsPercent": 80.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
+    },
+    {
+      "title": "Onimusha: Way of the Sword",
+      "currentPriceInr": 3079.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA27836_00-0000000000000001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
     },
     {
       "title": "Ghost of Tsushima DIRECTOR’S CUT",
@@ -93,20 +93,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0712/PjIoeaMt833otj5HukAWGfui.png"
     },
     {
-      "title": "ASTRO BOT Digital Deluxe Edition",
-      "currentPriceInr": 3599.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA21567_00-DDE0000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
-    },
-    {
       "title": "Resident Evil Remake Trilogy",
       "currentPriceInr": 1847.0,
       "regularPriceInr": 4399.0,
       "savingsPercent": 58.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA07412_00-BHB0000000000003",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2609/3b13548dff7274adaf3ff2504307e1cee0fc08be1cb5a73a.png"
+    },
+    {
+      "title": "ASTRO BOT Digital Deluxe Edition",
+      "currentPriceInr": 3599.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP9000-PPSA21567_00-DDE0000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
     },
     {
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -141,6 +141,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1101/6JXslFDceEZUjTfwEamrXFTJ.png"
     },
     {
+      "title": "A Way Out",
+      "currentPriceInr": 269.0,
+      "regularPriceInr": 1499.0,
+      "savingsPercent": 82.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-CUSA08004_00-AWAYOUTEU0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png"
+    },
+    {
       "title": "FINAL FANTASY VII REBIRTH",
       "currentPriceInr": 524.0,
       "regularPriceInr": 3499.0,
@@ -163,14 +171,6 @@
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP9000-CUSA10249_00-THELASTOFUSPART2",
       "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/UIRjzDjQKrOD4kx6ubmlOsrA.png"
-    },
-    {
-      "title": "A Way Out",
-      "currentPriceInr": 269.0,
-      "regularPriceInr": 1499.0,
-      "savingsPercent": 82.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-CUSA08004_00-AWAYOUTEU0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/FJ6nTizpJ2fM52kD2QyCUrLr.png"
     },
     {
       "title": "RESIDENT EVIL 2",
