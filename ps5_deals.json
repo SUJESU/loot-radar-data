@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:33:50.199912+00:00",
+  "updated_at": "2026-12-23T13:27:47.740160+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -21,14 +21,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1415/972f277c6ca05ffd7b4f290ba34ebc0131bffc73e2a7548d.png"
     },
     {
-      "title": "Resident Evil Requiem",
-      "currentPriceInr": 2199.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA31246_00-REREQUIEM0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
-    },
-    {
       "title": "Ghost of Yōtei™ Complete Edition",
       "currentPriceInr": 3749.0,
       "regularPriceInr": 4999.0,
@@ -37,12 +29,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/6b25d115aa9c67253d90d788cac632064dcc9d5b68abc2bc.png"
     },
     {
-      "title": "It Takes Two PS4™ & PS5™",
-      "currentPriceInr": 499.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
+      "title": "Resident Evil Requiem",
+      "currentPriceInr": 2199.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA31246_00-REREQUIEM0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
     },
     {
       "title": "Red Dead Redemption 2",
@@ -61,6 +53,22 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
     },
     {
+      "title": "It Takes Two PS4™ & PS5™",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
+    },
+    {
+      "title": "007 First Light",
+      "currentPriceInr": 1999.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP3969-PPSA11386_00-007FIRSTLIGHT000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/3f7672a695a9487071b261cc7c0d55ad7c25ebb39c8dc3ec.png"
+    },
+    {
       "title": "UFC® 6",
       "currentPriceInr": 2499.0,
       "regularPriceInr": 4999.0,
@@ -75,14 +83,6 @@
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA08560_00-SPLITSTANDARDED0",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2109/e91a606a8a96309d2349f48aac49c75bb8769b6610321f6b.png"
-    },
-    {
-      "title": "007 First Light",
-      "currentPriceInr": 1999.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP3969-PPSA11386_00-007FIRSTLIGHT000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/3f7672a695a9487071b261cc7c0d55ad7c25ebb39c8dc3ec.png"
     },
     {
       "title": "ELDEN RING PS4 & PS5",
@@ -133,6 +133,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2417/4d27754720206805d54f5beddfcc0817700af978a56ff0db.jpg"
     },
     {
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
+    },
+    {
       "title": "Grand Theft Auto V and Great White Shark Card Bundle",
       "currentPriceInr": 1899.0,
       "regularPriceInr": 3799.0,
@@ -149,12 +157,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/0c5df2b67b23263d055f3b78aeb77a6ce4668bb078fced77.jpg"
     },
     {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
+      "title": "NBA 2K27",
+      "currentPriceInr": 1999.0,
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA35889_00-NBA2K27000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
     },
     {
       "title": "Minecraft",
@@ -173,28 +181,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
     },
     {
-      "title": "NBA 2K27",
+      "title": "Sekiro™: Shadows Die Twice - Game of the Year Edition",
       "currentPriceInr": 1999.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA35889_00-NBA2K27000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA13801_00-SEKIROGAME000001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2818/ofQOsetcmEILO4MjvRudoUOC.png"
     },
     {
-      "title": "Resident Evil 4",
-      "currentPriceInr": 624.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA07412_00-RE4RMAINGAME0000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0712/PjIoeaMt833otj5HukAWGfui.png"
-    },
-    {
-      "title": "Marvel’s Wolverine Digital Deluxe Edition",
-      "currentPriceInr": 4311.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 23.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/861f8769a1f8a94656fc820d101ee57e17f5a5fb9a172195.jpg"
+      "title": "Crimson Desert Enhanced",
+      "currentPriceInr": 3599.0,
+      "regularPriceInr": 4499.0,
+      "savingsPercent": 20.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP4162-PPSA25286_00-0653729629077452",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1311/7f6eac305ef26d5fd7c6fd34800d38df8975177d0333fc13.jpg"
     }
   ]
 }
