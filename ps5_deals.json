@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:38:45.210144+00:00",
+  "updated_at": "2026-12-25T05:26:15.377175+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -77,20 +77,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/2ddd5851dd8280066f55321705c8e7b62a5b721e26aabee1.png"
     },
     {
-      "title": "ELDEN RING PS4 & PS5",
-      "currentPriceInr": 2274.0,
-      "regularPriceInr": 3499.0,
-      "savingsPercent": 35.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA04609_00-ELDENRING0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2214/636522fa4f2f7130c23e833a94774354a6dfb79db469face.jpg"
-    },
-    {
       "title": "Split Fiction",
       "currentPriceInr": 2399.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA08560_00-SPLITSTANDARDED0",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2109/e91a606a8a96309d2349f48aac49c75bb8769b6610321f6b.png"
+    },
+    {
+      "title": "ELDEN RING PS4 & PS5",
+      "currentPriceInr": 2274.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 35.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA04609_00-ELDENRING0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2214/636522fa4f2f7130c23e833a94774354a6dfb79db469face.jpg"
     },
     {
       "title": "Cricket 26 - The Official Game of the Ashes",
@@ -125,20 +125,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/9efdaf29e619bc09d0828687fb3273cf623e551ef01a8586.png"
     },
     {
+      "title": "Forza Horizon 5 Premium Edition",
+      "currentPriceInr": 2639.0,
+      "regularPriceInr": 6599.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA22327_00-0810100104879906",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/0c5df2b67b23263d055f3b78aeb77a6ce4668bb078fced77.jpg"
+    },
+    {
       "title": "Onimusha: Way of the Sword",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 4399.0,
       "savingsPercent": 30.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA27836_00-0000000000000001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
-    },
-    {
-      "title": "NBA 2K27",
-      "currentPriceInr": 1999.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA35889_00-NBA2K27000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
     },
     {
       "title": "Grand Theft Auto V and Great White Shark Card Bundle",
@@ -149,28 +149,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1116/d03298758448a61da3580f2cd03c0878e7de7e22c4809449.png"
     },
     {
-      "title": "Forza Horizon 5 Premium Edition",
-      "currentPriceInr": 2639.0,
-      "regularPriceInr": 6599.0,
-      "savingsPercent": 60.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA22327_00-0810100104879906",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/0c5df2b67b23263d055f3b78aeb77a6ce4668bb078fced77.jpg"
-    },
-    {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
-    },
-    {
-      "title": "Sekiro™: Shadows Die Twice - Game of the Year Edition",
+      "title": "NBA 2K27",
       "currentPriceInr": 1999.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA13801_00-SEKIROGAME000001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2818/ofQOsetcmEILO4MjvRudoUOC.png"
+      "regularPriceInr": 4999.0,
+      "savingsPercent": 60.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP1001-PPSA35889_00-NBA2K27000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
     },
     {
       "title": "Battlefield™ 6",
@@ -181,20 +165,36 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
     },
     {
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
+    },
+    {
+      "title": "Marvel’s Wolverine Digital Deluxe Edition",
+      "currentPriceInr": 4311.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 23.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/861f8769a1f8a94656fc820d101ee57e17f5a5fb9a172195.jpg"
+    },
+    {
+      "title": "Sekiro™: Shadows Die Twice - Game of the Year Edition",
+      "currentPriceInr": 1999.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA13801_00-SEKIROGAME000001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2818/ofQOsetcmEILO4MjvRudoUOC.png"
+    },
+    {
       "title": "Minecraft",
       "currentPriceInr": 1124.0,
       "regularPriceInr": 1499.0,
       "savingsPercent": 25.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP4433-PPSA17221_00-MINECRAFTPS50000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1020/91fe046f742042e3b31e57f7731dbe2226e1fd1e02a36223.jpg"
-    },
-    {
-      "title": "Baldur's Gate 3",
-      "currentPriceInr": 3787.0,
-      "regularPriceInr": 5827.0,
-      "savingsPercent": 35.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP3383-PPSA14002_00-0872837811678079",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1519/95cce955dc59d04e2ea5ab624a823ace14e9c5f7e24dfb8f.png"
     }
   ]
 }
