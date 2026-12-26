@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:22:34.292483+00:00",
+  "updated_at": "2026-12-26T12:44:33.561269+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -45,20 +45,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/3f7672a695a9487071b261cc7c0d55ad7c25ebb39c8dc3ec.png"
     },
     {
-      "title": "Resident Evil Requiem",
-      "currentPriceInr": 2199.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA31246_00-REREQUIEM0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
-    },
-    {
       "title": "Red Dead Redemption 2",
       "currentPriceInr": 1149.0,
       "regularPriceInr": 4599.0,
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
       "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "currentPriceInr": 2199.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA31246_00-REREQUIEM0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
     },
     {
       "title": "It Takes Two PS4™ & PS5™",
@@ -149,12 +149,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
     },
     {
+      "title": "Baldur's Gate 3",
+      "currentPriceInr": 3787.0,
+      "regularPriceInr": 5827.0,
+      "savingsPercent": 35.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP3383-PPSA14002_00-0872837811678079",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1519/95cce955dc59d04e2ea5ab624a823ace14e9c5f7e24dfb8f.png"
+    },
+    {
       "title": "Onimusha: Way of the Sword",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 4399.0,
       "savingsPercent": 30.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA27836_00-0000000000000001",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
+    },
+    {
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     },
     {
       "title": "Marvel’s Wolverine Digital Deluxe Edition",
@@ -171,22 +187,6 @@
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA19534_00-SANTIAGOSTANDARD",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
-    },
-    {
-      "title": "Baldur's Gate 3",
-      "currentPriceInr": 3787.0,
-      "regularPriceInr": 5827.0,
-      "savingsPercent": 35.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP3383-PPSA14002_00-0872837811678079",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1519/95cce955dc59d04e2ea5ab624a823ace14e9c5f7e24dfb8f.png"
-    },
-    {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     },
     {
       "title": "Sekiro™: Shadows Die Twice - Game of the Year Edition",
