@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:09:07.345830+00:00",
+  "updated_at": "2026-12-27T12:56:08.877009+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -29,20 +29,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/6b25d115aa9c67253d90d788cac632064dcc9d5b68abc2bc.png"
     },
     {
-      "title": "Black Myth: Wukong",
-      "currentPriceInr": 2799.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 30.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAME000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
-    },
-    {
       "title": "007 First Light",
       "currentPriceInr": 1999.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP3969-PPSA11386_00-007FIRSTLIGHT000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/3f7672a695a9487071b261cc7c0d55ad7c25ebb39c8dc3ec.png"
+    },
+    {
+      "title": "Black Myth: Wukong",
+      "currentPriceInr": 2799.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAME000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
     },
     {
       "title": "Red Dead Redemption 2",
@@ -133,14 +133,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1116/d03298758448a61da3580f2cd03c0878e7de7e22c4809449.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
-      "currentPriceInr": 6186.0,
-      "regularPriceInr": 8249.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW4VAULT00001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/9efdaf29e619bc09d0828687fb3273cf623e551ef01a8586.png"
-    },
-    {
       "title": "NBA 2K27",
       "currentPriceInr": 1999.0,
       "regularPriceInr": 4999.0,
@@ -149,12 +141,36 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png"
     },
     {
+      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "currentPriceInr": 6186.0,
+      "regularPriceInr": 8249.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW4VAULT00001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/9efdaf29e619bc09d0828687fb3273cf623e551ef01a8586.png"
+    },
+    {
       "title": "Baldur's Gate 3",
       "currentPriceInr": 3787.0,
       "regularPriceInr": 5827.0,
       "savingsPercent": 35.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP3383-PPSA14002_00-0872837811678079",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1519/95cce955dc59d04e2ea5ab624a823ace14e9c5f7e24dfb8f.png"
+    },
+    {
+      "title": "Marvel’s Wolverine Digital Deluxe Edition",
+      "currentPriceInr": 4311.0,
+      "regularPriceInr": 5599.0,
+      "savingsPercent": 23.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/861f8769a1f8a94656fc820d101ee57e17f5a5fb9a172195.jpg"
+    },
+    {
+      "title": "Black Myth: Wukong Digital Deluxe Edition",
+      "currentPriceInr": 3359.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAMEDELUXE000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2120/5f6a2d004d66d880a5b1ee034de46436959cedbd03f9221c.png"
     },
     {
       "title": "Onimusha: Way of the Sword",
@@ -173,28 +189,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
     },
     {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
-    },
-    {
-      "title": "Marvel’s Wolverine Digital Deluxe Edition",
-      "currentPriceInr": 4311.0,
-      "regularPriceInr": 5599.0,
-      "savingsPercent": 23.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/861f8769a1f8a94656fc820d101ee57e17f5a5fb9a172195.jpg"
-    },
-    {
-      "title": "Sekiro™: Shadows Die Twice - Game of the Year Edition",
-      "currentPriceInr": 1999.0,
-      "regularPriceInr": 3999.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-CUSA13801_00-SEKIROGAME000001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2818/ofQOsetcmEILO4MjvRudoUOC.png"
+      "title": "Crimson Desert Enhanced",
+      "currentPriceInr": 3599.0,
+      "regularPriceInr": 4499.0,
+      "savingsPercent": 20.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP4162-PPSA25286_00-0653729629077452",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1311/7f6eac305ef26d5fd7c6fd34800d38df8975177d0333fc13.jpg"
     }
   ]
 }
