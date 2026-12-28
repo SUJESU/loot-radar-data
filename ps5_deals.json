@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:41:11.720418+00:00",
+  "updated_at": "2026-12-28T16:00:28.360414+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -13,14 +13,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2321/31767ed959062148430bb9b54aa5cf1861c02496bdfeea2a.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "currentPriceInr": 4199.0,
-      "regularPriceInr": 5999.0,
-      "savingsPercent": 30.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW4STANDARD01",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1415/972f277c6ca05ffd7b4f290ba34ebc0131bffc73e2a7548d.png"
-    },
-    {
       "title": "Ghost of Yōtei™ Complete Edition",
       "currentPriceInr": 3749.0,
       "regularPriceInr": 4999.0,
@@ -29,12 +21,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/6b25d115aa9c67253d90d788cac632064dcc9d5b68abc2bc.png"
     },
     {
-      "title": "Black Myth: Wukong",
-      "currentPriceInr": 2799.0,
-      "regularPriceInr": 3999.0,
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "currentPriceInr": 4199.0,
+      "regularPriceInr": 5999.0,
       "savingsPercent": 30.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAME000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW4STANDARD01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1415/972f277c6ca05ffd7b4f290ba34ebc0131bffc73e2a7548d.png"
     },
     {
       "title": "007 First Light",
@@ -43,6 +35,14 @@
       "savingsPercent": 50.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP3969-PPSA11386_00-007FIRSTLIGHT000",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/3f7672a695a9487071b261cc7c0d55ad7c25ebb39c8dc3ec.png"
+    },
+    {
+      "title": "Black Myth: Wukong",
+      "currentPriceInr": 2799.0,
+      "regularPriceInr": 3999.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAME000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
     },
     {
       "title": "Red Dead Redemption 2",
@@ -173,6 +173,14 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2120/5f6a2d004d66d880a5b1ee034de46436959cedbd03f9221c.png"
     },
     {
+      "title": "Clair Obscur: Expedition 33",
+      "currentPriceInr": 2099.0,
+      "regularPriceInr": 2999.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP7579-PPSA17599_00-EXP33000000PS5EU",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/96d5b955f3833beb4e0be99c8699fa0abe83b81e2eb2a59e.jpg"
+    },
+    {
       "title": "Onimusha: Way of the Sword",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 4399.0,
@@ -187,14 +195,6 @@
       "savingsPercent": 20.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP4162-PPSA25286_00-0653729629077452",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1311/7f6eac305ef26d5fd7c6fd34800d38df8975177d0333fc13.jpg"
-    },
-    {
-      "title": "Battlefield™ 6",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA19534_00-SANTIAGOSTANDARD",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
     }
   ]
 }
