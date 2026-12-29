@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:00:28.360414+00:00",
+  "updated_at": "2026-12-29T01:39:40.998568+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -77,20 +77,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/2ddd5851dd8280066f55321705c8e7b62a5b721e26aabee1.png"
     },
     {
-      "title": "Cricket 26 - The Official Game of the Ashes",
-      "currentPriceInr": 2639.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 40.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP6665-PPSA28053_00-C260000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
-    },
-    {
       "title": "Split Fiction",
       "currentPriceInr": 2399.0,
       "regularPriceInr": 3999.0,
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA08560_00-SPLITSTANDARDED0",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2109/e91a606a8a96309d2349f48aac49c75bb8769b6610321f6b.png"
+    },
+    {
+      "title": "Cricket 26 - The Official Game of the Ashes",
+      "currentPriceInr": 2639.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP6665-PPSA28053_00-C260000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
     },
     {
       "title": "ELDEN RING PS4 & PS5",
@@ -149,20 +149,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1519/95cce955dc59d04e2ea5ab624a823ace14e9c5f7e24dfb8f.png"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
-      "currentPriceInr": 6186.0,
-      "regularPriceInr": 8249.0,
-      "savingsPercent": 25.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW4VAULT00001",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/9efdaf29e619bc09d0828687fb3273cf623e551ef01a8586.png"
-    },
-    {
       "title": "Marvel’s Wolverine Digital Deluxe Edition",
       "currentPriceInr": 4311.0,
       "regularPriceInr": 5599.0,
       "savingsPercent": 23.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/861f8769a1f8a94656fc820d101ee57e17f5a5fb9a172195.jpg"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "currentPriceInr": 6186.0,
+      "regularPriceInr": 8249.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0002-PPSA07950_00-CODMW4VAULT00001",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/9efdaf29e619bc09d0828687fb3273cf623e551ef01a8586.png"
     },
     {
       "title": "Black Myth: Wukong Digital Deluxe Edition",
