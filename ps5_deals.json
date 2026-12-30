@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:19:19.291116+00:00",
+  "updated_at": "2026-12-30T05:45:45.105611+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -45,14 +45,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
     },
     {
-      "title": "Red Dead Redemption 2",
-      "currentPriceInr": 1149.0,
-      "regularPriceInr": 4599.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
-      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
-    },
-    {
       "title": "Resident Evil Requiem",
       "currentPriceInr": 2199.0,
       "regularPriceInr": 4399.0,
@@ -61,12 +53,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
     },
     {
-      "title": "It Takes Two PS4™ & PS5™",
-      "currentPriceInr": 499.0,
-      "regularPriceInr": 2499.0,
-      "savingsPercent": 80.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
+      "title": "Red Dead Redemption 2",
+      "currentPriceInr": 1149.0,
+      "regularPriceInr": 4599.0,
+      "savingsPercent": 75.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
+      "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
     },
     {
       "title": "UFC® 6",
@@ -77,12 +69,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/2ddd5851dd8280066f55321705c8e7b62a5b721e26aabee1.png"
     },
     {
-      "title": "Cricket 26 - The Official Game of the Ashes",
-      "currentPriceInr": 2639.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 40.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP6665-PPSA28053_00-C260000000000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
+      "title": "It Takes Two PS4™ & PS5™",
+      "currentPriceInr": 499.0,
+      "regularPriceInr": 2499.0,
+      "savingsPercent": 80.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0006-PPSA02343_00-ITTAKESTWORETAIL",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png"
     },
     {
       "title": "Split Fiction",
@@ -91,6 +83,14 @@
       "savingsPercent": 40.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA08560_00-SPLITSTANDARDED0",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2109/e91a606a8a96309d2349f48aac49c75bb8769b6610321f6b.png"
+    },
+    {
+      "title": "Cricket 26 - The Official Game of the Ashes",
+      "currentPriceInr": 2639.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 40.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP6665-PPSA28053_00-C260000000000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/a5b882c6b1b448e990b79fbfd06b8e418a18fe8a448e3411.jpg"
     },
     {
       "title": "Forza Horizon 5 Standard Edition",
@@ -189,12 +189,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/96d5b955f3833beb4e0be99c8699fa0abe83b81e2eb2a59e.jpg"
     },
     {
-      "title": "Battlefield™ 6",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA19534_00-SANTIAGOSTANDARD",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     }
   ]
 }
