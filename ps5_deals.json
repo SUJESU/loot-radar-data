@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:27:04.999076+00:00",
+  "updated_at": "2026-12-31T05:47:42.434215+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -45,20 +45,20 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png"
     },
     {
-      "title": "Resident Evil Requiem",
-      "currentPriceInr": 2199.0,
-      "regularPriceInr": 4399.0,
-      "savingsPercent": 50.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA31246_00-REREQUIEM0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
-    },
-    {
       "title": "Red Dead Redemption 2",
       "currentPriceInr": 1149.0,
       "regularPriceInr": 4599.0,
       "savingsPercent": 75.0,
       "dealUrl": "https://store.playstation.com/en-in/product/EP1004-CUSA08519_00-REDEMPTIONFULL02",
       "thumbUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "currentPriceInr": 2199.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 50.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0102-PPSA31246_00-REREQUIEM0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png"
     },
     {
       "title": "UFC® 6",
@@ -101,14 +101,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2417/4d27754720206805d54f5beddfcc0817700af978a56ff0db.jpg"
     },
     {
-      "title": "ELDEN RING PS4 & PS5",
-      "currentPriceInr": 2274.0,
-      "regularPriceInr": 3499.0,
-      "savingsPercent": 35.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA04609_00-ELDENRING0000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2214/636522fa4f2f7130c23e833a94774354a6dfb79db469face.jpg"
-    },
-    {
       "title": "Grand Theft Auto V and Great White Shark Card Bundle",
       "currentPriceInr": 1899.0,
       "regularPriceInr": 3799.0,
@@ -123,6 +115,14 @@
       "savingsPercent": 60.0,
       "dealUrl": "https://store.playstation.com/en-in/product/UP6312-PPSA22327_00-0810100104879906",
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/0c5df2b67b23263d055f3b78aeb77a6ce4668bb078fced77.jpg"
+    },
+    {
+      "title": "ELDEN RING PS4 & PS5",
+      "currentPriceInr": 2274.0,
+      "regularPriceInr": 3499.0,
+      "savingsPercent": 35.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP0700-PPSA04609_00-ELDENRING0000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2214/636522fa4f2f7130c23e833a94774354a6dfb79db469face.jpg"
     },
     {
       "title": "NBA 2K27",
@@ -165,14 +165,6 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/9efdaf29e619bc09d0828687fb3273cf623e551ef01a8586.png"
     },
     {
-      "title": "Black Myth: Wukong Digital Deluxe Edition",
-      "currentPriceInr": 3359.0,
-      "regularPriceInr": 4799.0,
-      "savingsPercent": 30.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAMEDELUXE000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2120/5f6a2d004d66d880a5b1ee034de46436959cedbd03f9221c.png"
-    },
-    {
       "title": "Onimusha: Way of the Sword",
       "currentPriceInr": 3079.0,
       "regularPriceInr": 4399.0,
@@ -181,20 +173,28 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png"
     },
     {
-      "title": "Battlefield™ 6",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA19534_00-SANTIAGOSTANDARD",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
+      "title": "Minecraft",
+      "currentPriceInr": 1124.0,
+      "regularPriceInr": 1499.0,
+      "savingsPercent": 25.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP4433-PPSA17221_00-MINECRAFTPS50000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1020/91fe046f742042e3b31e57f7731dbe2226e1fd1e02a36223.jpg"
     },
     {
-      "title": "PRAGMATA",
-      "currentPriceInr": 2507.0,
-      "regularPriceInr": 3799.0,
-      "savingsPercent": 34.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
+      "title": "Hogwarts Legacy PS5 Version",
+      "currentPriceInr": 439.0,
+      "regularPriceInr": 4399.0,
+      "savingsPercent": 90.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png"
+    },
+    {
+      "title": "Black Myth: Wukong Digital Deluxe Edition",
+      "currentPriceInr": 3359.0,
+      "regularPriceInr": 4799.0,
+      "savingsPercent": 30.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/HP6545-PPSA23226_00-GAMEDELUXE000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2120/5f6a2d004d66d880a5b1ee034de46436959cedbd03f9221c.png"
     }
   ]
 }
