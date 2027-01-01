@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:08:46.250636+00:00",
+  "updated_at": "2027-01-01T19:39:26.750581+00:00",
   "region": "IN",
   "currency": "INR",
   "count": 24,
@@ -189,12 +189,12 @@
       "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png"
     },
     {
-      "title": "Battlefield™ 6",
-      "currentPriceInr": 1249.0,
-      "regularPriceInr": 4999.0,
-      "savingsPercent": 75.0,
-      "dealUrl": "https://store.playstation.com/en-in/product/UP0006-PPSA19534_00-SANTIAGOSTANDARD",
-      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/7262f0bce0e977a4eda78df1a00af04578583c15d8fb1e10.png"
+      "title": "PRAGMATA",
+      "currentPriceInr": 2507.0,
+      "regularPriceInr": 3799.0,
+      "savingsPercent": 34.0,
+      "dealUrl": "https://store.playstation.com/en-in/product/UP0102-PPSA02530_00-PRAGMATA00000000",
+      "thumbUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/903271eb79de107c27515fd04ee6f9e9cfdf2d6028a48673.png"
     }
   ]
 }
